@@ -1,0 +1,145 @@
+[00:00:01.173] Server  LOG     ✓ Ready in 769ms
+[00:00:02.421] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:03.259] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRootHTTPAccessFallbackBoundary>
+      <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+        <HTTPAccessFallbackErrorBoundary pathname="/backtest" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <Head>
+              <__next_root_layout_boundary__>
+                <SegmentViewNode type="layout" pagePath="layout.tsx">
+                  <SegmentTrieNode>
+                  <link>
+                  <script>
+                  <script>
+                  <script>
+                  <RootLayout>
+                    <html lang="en" className="dark">
+                      <body className="geist_a715...">
+                        <div className="flex min-h...">
+                          <Sidebar>
+                          <div className="flex-1 fle...">
+                            <Header>
+                              <header className="sticky top...">
+                                <div>
+                                <div className="flex items...">
+                                  <span className="text-sm text-[#8b949e] font-mono hidden sm:block">
++                                   13:05:20
+-                                   1:05:19 PM
+                                  ...
+                            ...
+              ...
+
+[00:00:05.536] Browser ERROR   WebSocket error: {"isTrusted":true}
+[00:00:05.536] Browser LOG     WebSocket disconnected
+[00:00:05.755] Browser LOG     WebSocket connected
+[00:00:09.669] Browser LOG     WebSocket disconnected
+[00:00:14.897] Browser LOG     WebSocket connected
+[00:04:30.454] Server  LOG     ✓ Compiled in 78ms
+[00:07:08.413] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:08.593] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRootHTTPAccessFallbackBoundary>
+      <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+        <HTTPAccessFallbackErrorBoundary pathname="/backtest" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <Head>
+              <__next_root_layout_boundary__>
+                <SegmentViewNode type="layout" pagePath="layout.tsx">
+                  <SegmentTrieNode>
+                  <link>
+                  <script>
+                  <script>
+                  <script>
+                  <RootLayout>
+                    <html lang="en" className="dark">
+                      <body className="geist_a715...">
+                        <div className="flex min-h...">
+                          <Sidebar>
+                          <div className="flex-1 fle...">
+                            <Header>
+                              <header className="sticky top...">
+                                <div>
+                                <div className="flex items...">
+                                  <span className="text-sm text-[#8b949e] font-mono hidden sm:block">
++                                   13:12:26
+-                                   1:12:25 PM
+                                  ...
+                            ...
+              ...
+
+[00:09:16.512] Server  LOG     ✓ Compiled in 124ms
+[00:10:40.710] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:40.933] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <DevRootHTTPAccessFallbackBoundary>
+      <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+        <HTTPAccessFallbackErrorBoundary pathname="/backtest" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <Head>
+              <__next_root_layout_boundary__>
+                <SegmentViewNode type="layout" pagePath="layout.tsx">
+                  <SegmentTrieNode>
+                  <link>
+                  <script>
+                  <script>
+                  <script>
+                  <RootLayout>
+                    <html lang="en" className="dark">
+                      <body className="geist_a715...">
+                        <div className="flex min-h...">
+                          <Sidebar>
+                          <div className="flex-1 fle...">
+                            <Header>
+                              <header className="sticky top...">
+                                <div>
+                                <div className="flex items...">
+                                  <span className="text-sm text-[#8b949e] font-mono hidden sm:block">
++                                   13:15:58
+-                                   1:15:57 PM
+                                  ...
+                            ...
+              ...
+
+[00:18:26.267] Server  LOG     ✓ Compiled in 37ms
+[00:20:02.450] Server  LOG     ✓ Compiled in 53ms
+[00:20:19.785] Server  LOG     ✓ Compiled in 40ms
+[00:20:33.125] Server  LOG     ✓ Compiled in 41ms
+[00:24:10.553] Server  LOG     ✓ Compiled in 118ms

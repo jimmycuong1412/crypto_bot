@@ -1,0 +1,3 @@
+{
+  "/api/binance/validate/route": "app/api/binance/validate/route.js"
+}

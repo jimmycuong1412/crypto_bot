@@ -1,0 +1,16 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/analysis/page": "/analysis",
+  "/api/binance/proxy/route": "/api/binance/proxy",
+  "/api/binance/validate/route": "/api/binance/validate",
+  "/backtest/page": "/backtest",
+  "/bots/page": "/bots",
+  "/favicon.ico/route": "/favicon.ico",
+  "/learn/page": "/learn",
+  "/page": "/",
+  "/portfolio/page": "/portfolio",
+  "/settings/page": "/settings",
+  "/trade/page": "/trade",
+  "/whales/page": "/whales"
+}

@@ -1,0 +1,16 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/analysis/page": "app/analysis/page.js",
+  "/api/binance/proxy/route": "app/api/binance/proxy/route.js",
+  "/api/binance/validate/route": "app/api/binance/validate/route.js",
+  "/backtest/page": "app/backtest/page.js",
+  "/bots/page": "app/bots/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/learn/page": "app/learn/page.js",
+  "/page": "app/page.js",
+  "/portfolio/page": "app/portfolio/page.js",
+  "/settings/page": "app/settings/page.js",
+  "/trade/page": "app/trade/page.js",
+  "/whales/page": "app/whales/page.js"
+}
